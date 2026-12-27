@@ -1,0 +1,40 @@
+# environment / caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# build output
+/build/
+/dist/
+/build_out/
+
+# app output and user projects
+/outputs/
+*_outputs/
+/projects/
+*.csproj.json
+*.opju
+*.opj
+
+# keys and signatures
+*.key
+*.pem
+integrity.sig
+
+# measurement data (only the synthetic files in examples/ belong here)
+[Rr]aw[_ -][Dd]ata/
+*.wrd
+*.cyc
+*_DC.txt
+*_CYC.txt
+ContinuationData.csv
+CycleData.csv
+!examples/SYNTHETIC_*/*
+
+# OS / editor
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

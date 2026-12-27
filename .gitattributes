@@ -1,0 +1,5 @@
+* text=auto
+*.bat text eol=crlf
+*.png binary
+# demo data keeps the byte layout of the instrument exports (CRLF, cp949)
+examples/SYNTHETIC_*/** -text
